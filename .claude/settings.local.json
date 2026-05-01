@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(python two_sum.py)",
-      "Bash(python squares_of_sorted_array.py)"
-    ]
-  }
-}
